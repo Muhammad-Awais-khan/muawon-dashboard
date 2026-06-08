@@ -29,7 +29,9 @@ st.sidebar.markdown("---")
 st.sidebar.caption("Muawon AI is Aintora's internal agentic AI system for B2B lead generation, outreach, and inbox management.")
 st.sidebar.markdown("---")
 st.sidebar.warning("All data shown is mock data. The underlying system is real and running in production.")
-
+st.sidebar.markdown("---")
+st.sidebar.markdown("**System Walkthrough**")
+st.sidebar.video("https://youtu.be/25m-lOTb2Zk")
 
 # ── Mock data banner ───────────────────────────────────────────────
 
