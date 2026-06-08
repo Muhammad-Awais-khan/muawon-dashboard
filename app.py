@@ -36,7 +36,9 @@ st.sidebar.video("https://youtu.be/25m-lOTb2Zk")
 # ── Mock data banner ───────────────────────────────────────────────
 
 st.info("All data shown in this dashboard is mock data for demonstration purposes. Muawon AI is a real production system running live at Aintora.")
-
+st.markdown("### System Walkthrough")
+st.video("https://youtu.be/25m-lOTb2Zk")
+st.markdown("---")
 
 # ── Status Colors ──────────────────────────────────────────────────
 
